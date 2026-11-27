@@ -107,7 +107,6 @@ image: https://cdn-media-1.freecodecamp.org/images/1*PNlbgb05IwSxOhAz0aA2rg.png
 - [DOMPurify](https://cure53.de/purify)
 
 #### Framework
-- [Svelte](https://svelte.dev) :heavy_check_mark:
 - [Preact](https://preactjs.com) :heavy_check_mark:
 - [Mithril](https://mithril.js.org) :heavy_check_mark:
 - [Riot](https://riot.js.org) :heavy_check_mark:
