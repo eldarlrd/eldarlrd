@@ -55,7 +55,7 @@ hide_table_of_contents: true
 - [Nodemailer](https://nodemailer.com)
 
 #### Logs
-- [winston](https://github.com/winstonjs/winston)
+- [winston](https://github.com/winstonjs/winston) :heavy_check_mark:
 
 #### Framework
 - [Express](https://expressjs.com)
