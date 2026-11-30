@@ -54,6 +54,9 @@ hide_table_of_contents: true
 #### Email
 - [Nodemailer](https://nodemailer.com)
 
+#### Logs
+- [winston](https://github.com/winstonjs/winston)
+
 #### Framework
 - [Express](https://expressjs.com)
 - [Astro](https://astro.build)
