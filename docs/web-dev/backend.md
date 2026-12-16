@@ -5,7 +5,7 @@ keywords: [ web-dev, backend, node ]
 image: https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg
 hide_table_of_contents: true
 ---
-# 🦎 Backend
+# 🗄️ Backend
 **Libraries and frameworks for database work and processing.**
 
 **The :heavy_check_mark: is appended to those that have been tried and verified by me.**

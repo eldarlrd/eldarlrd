@@ -76,7 +76,7 @@ export default {
 
   themeConfig: {
     image:
-      'https://repository-images.githubusercontent.com/566728249/8628b199-1f8b-4d49-9b2a-b238aa752688',
+      'https://repository-images.githubusercontent.com/566728249/9f7d4fb3-8d14-417c-ab65-0cbd8764909f',
     colorMode: {
       respectPrefersColorScheme: true
     },
@@ -153,7 +153,7 @@ export default {
               to: 'web-dev/design'
             },
             {
-              label: '🦎 Backend',
+              label: '🗄️ Backend',
               to: 'web-dev/backend'
             },
             {
